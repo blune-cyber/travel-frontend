@@ -1,3 +1,8 @@
+import { Catalog } from '@/components/Catalog';
+import { Explorer } from '@/features/destinations/Explorer';
+import { Details } from '@/features/destinations/Details';
+import { Packages } from '@/features/packages/Packages';
+import { Favorites } from '@/features/collections/Favorites';
 import { useEffect } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
 import { Home } from './features/home/Home';
@@ -14,6 +19,30 @@ export function App() {
       <Route path="/" element={<Home />} />
       <Route element={<Screen />}>
         <Route path="components" element={<Components />} />
+        <Route
+          path="destinations"
+          element={<Catalog>{(catalog) => <Explorer catalog={catalog} />}</Catalog>}
+        />
+        <Route
+          path="destinations/:id"
+          element={<Catalog>{(catalog) => <Details catalog={catalog} />}</Catalog>}
+        />
+        <Route
+          path="packages/:id"
+          element={<Catalog>{(catalog) => <Details catalog={catalog} pack />}</Catalog>}
+        />
+        <Route
+          path="packages"
+          element={<Catalog>{(catalog) => <Packages catalog={catalog} />}</Catalog>}
+        />
+        <Route
+          path="packages/compare"
+          element={<Catalog>{(catalog) => <Packages catalog={catalog} compare />}</Catalog>}
+        />
+        <Route
+          path="favorites"
+          element={<Catalog>{(catalog) => <Favorites catalog={catalog} />}</Catalog>}
+        />
       </Route>
     </Routes>
   );

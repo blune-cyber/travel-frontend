@@ -1,0 +1,20 @@
+.days,
+.bullets {
+  list-style: none;
+  margin: 14px 0 26px;
+}
+.days li,
+.bullets li {
+  display: flex;
+  gap: var(--space-16);
+  padding: var(--space-12) 0;
+  border-bottom: var(--rule);
+}
+.bullets li:before {
+  content: '✧';
+  color: var(--gold);
+}
+.days li strong {
+  color: var(--gold);
+  white-space: nowrap;
+}
