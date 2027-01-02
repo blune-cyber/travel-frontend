@@ -18,8 +18,6 @@
 }
 .scene.is-current {
   opacity: 1;
-}
-.scene.is-current {
   animation: cinematic-drift 10.5s cubic-bezier(0.2, 0.45, 0.35, 1) both;
 }
 @keyframes cinematic-drift {

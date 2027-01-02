@@ -35,11 +35,13 @@ const savedItem = baseUrl + endpoints.favorites + '/:kind/:id';
 const tripItem = baseUrl + endpoints.trips + '/:id';
 const known = (id: string) => destinations.some((place) => place.id === id);
 export const handlers = [
-  ...[
-    [endpoints.destinations, destinations],
-    [endpoints.packages, packages],
-    [endpoints.itineraries, itineraries],
-  ].map(([path, rows]) =>
+  ...(
+    [
+      [endpoints.destinations, destinations],
+      [endpoints.packages, packages],
+      [endpoints.itineraries, itineraries],
+    ] as const
+  ).map(([path, rows]) =>
     http.get(baseUrl + path, async () => {
       await delay(180);
       return HttpResponse.json(rows);

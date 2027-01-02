@@ -1,3 +1,4 @@
+import { mockEnabled } from '@/services/config';
 import { useQuery } from '@tanstack/react-query';
 import { favoriteQuery } from '@/services/collections';
 import type { Journey } from '@/services/catalog';
@@ -30,7 +31,10 @@ export function Favorites({ catalog }: { catalog: Journey[] }) {
         accent="favorites"
         action={<ActionLink to="/destinations">Explore destinations</ActionLink>}
       />
-      <p className={l.small}>Saved in this browser. {priceNote}</p>
+      <p className={l.small}>
+        {mockEnabled && 'Saved in this browser. '}
+        {priceNote}
+      </p>
       {places.length > 0 && (
         <>
           <h3 className={l.pad}>Destinations</h3>

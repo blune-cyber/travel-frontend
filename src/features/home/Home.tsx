@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { Link, useNavigate, useParams } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { favoriteQuery } from '@/services/collections';
 import type { Journey } from '@/services/catalog';
@@ -22,11 +22,10 @@ const categories = [
   ['Adventure', 'cappadocia'],
 ] as const;
 function Section({ label, children }: { label: string; children: ReactNode }) {
-  const { hash } = useLocation();
   const ref = useRef<HTMLElement>(null);
   useEffect(() => {
     const node = ref.current;
-    if (hash === '#' + label.split(' ')[0]?.toLowerCase()) node?.scrollIntoView();
+
     if (!node || !window.IntersectionObserver) return;
     const observer = new IntersectionObserver((entries) => {
       if (entries.some((e) => e.isIntersecting)) {
@@ -36,7 +35,7 @@ function Section({ label, children }: { label: string; children: ReactNode }) {
     });
     observer.observe(node);
     return () => observer.disconnect();
-  }, [hash, label]);
+  }, []);
   return (
     <section ref={ref} className={s.block} aria-label={label}>
       {children}
@@ -66,69 +65,107 @@ function Invitation({ catalog }: { catalog: Journey[] }) {
     </Section>
   );
 }
-function Discovery({ catalog }: { catalog: Journey[] }) {
+function Curated({ catalog }: { catalog: Journey[] }) {
+  return (
+    <Section label="Curated destinations">
+      <Heading
+        section
+        title="Curated"
+        accent="destinations"
+        kicker="Waylune picks"
+        action={
+          <ActionLink to="/destinations">
+            <Icon name="grid" />
+            View all destinations
+          </ActionLink>
+        }
+      />
+      <div className={l.grid}>
+        {catalog.slice(0, 4).map((j) => (
+          <DestinationCard key={j.place.id} journey={j} />
+        ))}
+      </div>
+    </Section>
+  );
+}
+function Experiences({ catalog }: { catalog: Journey[] }) {
+  return (
+    <Section label="Travel experiences">
+      <Heading section title="Find your" accent="travel style" />
+      <div className={l.grid}>
+        {categories.map(([style, id]) => {
+          const place =
+            catalog.find((j) => j.place.id === id)?.place ??
+            catalog.find((j) => j.place.style === style)?.place;
+          return (
+            place && (
+              <Link
+                className={picture(s.experience, true)}
+                key={style}
+                to={'/destinations?style=' + style}
+              >
+                <Photo image={place.images[style === 'Coastal' ? 1 : 0]} />
+                <Icon name={style} />
+                <h3 className={s.name}>{style}</h3>
+              </Link>
+            )
+          );
+        })}
+      </div>
+    </Section>
+  );
+}
+function Featured({ catalog }: { catalog: Journey[] }) {
   const featured = ['wadi-rum', 'kyoto', 'amalfi']
     .map((id) => catalog.find((j) => j.place.id === id))
     .filter((j) => j !== undefined);
   return (
+    <Section label="Featured trips">
+      <Heading
+        section
+        title="Featured"
+        accent="trips"
+        action={<ActionLink to="/packages">All packages</ActionLink>}
+      />
+      <div className={[l.grid, l.three].join(' ')}>
+        {(featured.length ? featured : catalog.slice(0, 3)).map((j) => (
+          <TripCard key={j.offer.id} journey={j} />
+        ))}
+      </div>
+      <p className={[l.small, s.note].join(' ')}>{priceNote}</p>
+    </Section>
+  );
+}
+const sections = {
+  curated: Curated,
+  experiences: Experiences,
+  featured: Featured,
+  invitation: Invitation,
+};
+export function ComponentPreview() {
+  const { section } = useParams();
+  const navigate = useNavigate();
+  const Preview = Object.entries(sections).find(([key]) => key === section)?.[1];
+  return (
+    <main tabIndex={-1}>
+      {section === 'footer' ? (
+        <Footer replay={() => navigate('/')} />
+      ) : (
+        Preview && <Catalog>{(items) => <Preview catalog={items} />}</Catalog>
+      )}
+      <nav className={s.review} aria-label="Review">
+        <ActionLink to="/components">All components</ActionLink>
+        <ActionLink to="/">Full homepage</ActionLink>
+      </nav>
+    </main>
+  );
+}
+function Discovery({ catalog }: { catalog: Journey[] }) {
+  return (
     <>
-      <Section label="Curated destinations">
-        <Heading
-          section
-          title="Curated"
-          accent="destinations"
-          kicker="Waylune picks"
-          action={
-            <ActionLink to="/destinations">
-              <Icon name="grid" />
-              View all destinations
-            </ActionLink>
-          }
-        />
-        <div className={l.grid}>
-          {catalog.slice(0, 4).map((j) => (
-            <DestinationCard key={j.place.id} journey={j} />
-          ))}
-        </div>
-      </Section>
-      <Section label="Travel experiences">
-        <Heading section title="Find your" accent="travel style" />
-        <div className={l.grid}>
-          {categories.map(([style, id]) => {
-            const place =
-              catalog.find((j) => j.place.id === id)?.place ??
-              catalog.find((j) => j.place.style === style)?.place;
-            return (
-              place && (
-                <Link
-                  className={picture(s.experience, true)}
-                  key={style}
-                  to={'/destinations?style=' + style}
-                >
-                  <Photo image={place.images[style === 'Coastal' ? 1 : 0]} />
-                  <Icon name={style} />
-                  <h3 className={s.name}>{style}</h3>
-                </Link>
-              )
-            );
-          })}
-        </div>
-      </Section>
-      <Section label="Featured trips">
-        <Heading
-          section
-          title="Featured"
-          accent="trips"
-          action={<ActionLink to="/packages">All packages</ActionLink>}
-        />
-        <div className={[l.grid, l.three].join(' ')}>
-          {(featured.length ? featured : catalog.slice(0, 3)).map((j) => (
-            <TripCard key={j.offer.id} journey={j} />
-          ))}
-        </div>
-        <p className={[l.small, s.note].join(' ')}>{priceNote}</p>
-      </Section>
-      <Invitation catalog={catalog} />
+      {Object.entries(sections).map(([key, Part]) => (
+        <Part key={key} catalog={catalog} />
+      ))}
     </>
   );
 }

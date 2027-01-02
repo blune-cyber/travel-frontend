@@ -1,3 +1,4 @@
+import { mockEnabled } from '@/services/config';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
@@ -10,7 +11,7 @@ const container = document.getElementById('root');
 if (!container) throw new Error('Missing application root');
 const root = createRoot(container);
 async function start() {
-  if (import.meta.env.VITE_MOCK_API !== 'false') {
+  if (mockEnabled) {
     const { worker } = await import('./mocks/browser');
     await worker.start({ onUnhandledRequest: 'bypass', quiet: true });
   }

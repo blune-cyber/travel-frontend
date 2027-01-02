@@ -27,11 +27,11 @@ export function Screen() {
 }
 const links = [
   ['Full homepage', '/'],
-  ['Curated destinations', '/#curated'],
-  ['Travel experiences', '/#travel'],
-  ['Featured trips', '/#featured'],
-  ['Planning invitation', '/#planning'],
-  ['Footer', '/#footer'],
+  ['Curated destinations', '/components/curated'],
+  ['Travel experiences', '/components/experiences'],
+  ['Featured trips', '/components/featured'],
+  ['Planning invitation', '/components/invitation'],
+  ['Footer', '/components/footer'],
   ['Destination explorer', '/destinations'],
   ['Destination details', '/destinations/santorini'],
   ['Packages', '/packages'],
@@ -41,14 +41,14 @@ const links = [
   ['My favorites', '/favorites'],
   ['My trips', '/trips'],
   ['Booking preview', '/booking/kyoto'],
-];
+] as const;
 export function Components() {
   return (
     <>
       <Heading title="Waylune" accent="components" />
       <div className={s.reviewList}>
         {links.map(([name, to]) => (
-          <ActionLink key={name} to={to ?? '/'}>
+          <ActionLink key={name} to={to}>
             {name}
           </ActionLink>
         ))}

@@ -101,3 +101,11 @@
     margin-inline: 18px;
   }
 }
+.review {
+  border-top: var(--rule);
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 30px 20px;
+}

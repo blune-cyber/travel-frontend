@@ -1,3 +1,4 @@
+import { mockEnabled } from '@/services/config';
 import { useState } from 'react';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import type { Journey } from '@/services/catalog';
@@ -53,7 +54,9 @@ export function Trips({ catalog }: { catalog: Journey[] }) {
         </EmptyState>
       ) : (
         <>
-          <p>These plans are saved in this browser. Costs are illustrative in USD.</p>
+          <p>
+            {mockEnabled && 'These plans are saved in this browser. '}Costs are illustrative in USD.
+          </p>
           {query.data.map((t) => {
             const lead = catalog.find((j) => j.place.id === t.stops[0]);
             return (

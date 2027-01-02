@@ -1,11 +1,8 @@
 .heading {
   display: flex;
-  align-items: center;
   justify-content: space-between;
   gap: 18px;
   flex-wrap: wrap;
-}
-.heading {
   margin-bottom: clamp(24px, 2.35vw, 36px);
   align-items: flex-end;
 }
@@ -13,8 +10,8 @@
   margin-bottom: 3px;
 }
 .kicker {
-  display: flex;
   align-items: center;
+  display: flex;
   gap: 10px;
   font-size: 0.79rem;
   letter-spacing: 0.17em;
@@ -49,6 +46,7 @@
     font-size: clamp(1.875rem, 8vw, 2.5rem);
   }
   .heading {
+    align-items: center;
     gap: var(--space-16);
     margin-bottom: 23px;
   }

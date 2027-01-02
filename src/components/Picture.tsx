@@ -9,15 +9,21 @@ function source(src: string) {
   return assets['../assets/images/' + src] ?? src;
 }
 export function Photo({ image }: { image: Destination['images'][number] }) {
-  const [failed, setFailed] = useState(false);
-  if (failed) return <span className={s.failed}>Photo unavailable</span>;
+  const [loaded, setLoaded] = useState('');
+  const [failed, setFailed] = useState('');
+  if (failed === image.src) return <span className={s.failed}>Photo unavailable</span>;
   return (
     <img
       alt={image.alt}
       src={source(image.src)}
       loading="lazy"
-      onError={() => setFailed(true)}
-      className={[s.photo, image.src.startsWith('amalfi') ? s.coast : ''].join(' ')}
+      onLoad={() => setLoaded(image.src)}
+      onError={() => setFailed(image.src)}
+      className={[
+        s.photo,
+        loaded === image.src ? '' : s.loading,
+        image.src.startsWith('amalfi') ? s.coast : '',
+      ].join(' ')}
     />
   );
 }

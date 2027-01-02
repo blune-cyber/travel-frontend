@@ -54,12 +54,12 @@
   overflow: hidden;
   padding: 0 var(--space-24);
   height: 68px;
-  border-radius: var(--space-12);
+  border-radius: var(--radius-input);
   border: none;
   background: var(--amber);
   color: var(--midnight);
   font-weight: 700;
-  font-size: var(--space-16);
+  font-size: 1rem;
   white-space: nowrap;
   display: flex;
   align-items: center;
@@ -69,7 +69,7 @@
   margin-left: 6px;
 }
 .explore:before {
-  background: linear-gradient(90deg, #f6d9ab, var(--gold));
+  background: var(--amber-hover);
 }
 .explore > * {
   position: relative;

@@ -8,7 +8,7 @@ import { Packages } from '@/features/packages/Packages';
 import { Favorites } from '@/features/collections/Favorites';
 import { useEffect } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
-import { Home } from './features/home/Home';
+import { Home, ComponentPreview } from './features/home/Home';
 import { Components, Screen } from './layouts/Screen';
 
 export function App() {
@@ -20,6 +20,7 @@ export function App() {
   return (
     <Routes>
       <Route path="/" element={<Home />} />
+      <Route path="/components/:section" element={<ComponentPreview />} />
       <Route element={<Screen />}>
         <Route path="components" element={<Components />} />
         <Route

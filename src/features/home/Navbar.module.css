@@ -11,11 +11,6 @@
   height: auto;
   display: block;
 }
-.desktop-nav {
-  display: block;
-  width: 100%;
-  height: auto;
-}
 
 .mobile-nav {
   display: none;
@@ -38,7 +33,7 @@
     margin: 14px var(--space-24);
     padding: var(--space-8) var(--space-12) var(--space-12);
     background: linear-gradient(115deg, #17243cf7, #10192eeb);
-    border-radius: var(--space-16);
+    border-radius: 16px;
     border-bottom: 1px solid #edbd7a99;
   }
   .mobile-logo {
@@ -123,7 +118,7 @@
     padding: 0 var(--space-8);
   }
   .mobile-actions .mobile-plan {
-    font-size: var(--space-12);
+    font-size: 0.75rem;
   }
   .mobile-actions .mobile-fav {
     display: none;

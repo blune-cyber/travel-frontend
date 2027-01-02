@@ -44,6 +44,7 @@ function Wizard({ catalog, existing, initial }: Props) {
   const [settings, setSettings] = useState(() => defaults(initial, existing));
   const [days, setDays] = useState(existing?.days ?? []);
   const [message, setMessage] = useState('');
+  const lastPlan = useRef(settings);
   const form = useRef<HTMLFormElement>(null);
   const navigate = useNavigate();
   const client = useQueryClient();
@@ -100,7 +101,7 @@ function Wizard({ catalog, existing, initial }: Props) {
     }
     go(step + 1);
   }
-  const lastPlan = useRef(settings);
+
   const props = { settings, change };
   return (
     <>

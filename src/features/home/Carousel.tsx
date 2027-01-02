@@ -27,7 +27,11 @@ export function Carousel({ searchActive }: { searchActive: boolean }) {
     <>
       <div aria-hidden className={s.heroScenes}>
         {scenes.map((name, i) => (
-          <div key={name} className={[s.scene, i === index ? s.isCurrent : ''].join(' ')} />
+          <div
+            key={name}
+            data-current={i === index}
+            className={[s.scene, i === index ? s.isCurrent : ''].join(' ')}
+          />
         ))}
       </div>
       <div className={s.carouselBottom} role="group" aria-label="Featured destination carousel">
