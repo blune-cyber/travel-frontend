@@ -1,0 +1,86 @@
+[
+  {
+    "destinationId": "santorini",
+    "activities": [
+      "Blue domes in Oia",
+      "Walk the lanes of Fira",
+      "Sail across the caldera",
+      "Taste tomatoes and fava in Pyrgos"
+    ]
+  },
+  {
+    "destinationId": "kyoto",
+    "activities": [
+      "Walk through historic Higashiyama",
+      "Follow the gates at Fushimi Inari",
+      "Visit the bamboo grove in Arashiyama",
+      "Try a tea ceremony",
+      "Sample pickles at Nishiki Market"
+    ]
+  },
+  {
+    "destinationId": "dolomites",
+    "activities": [
+      "Explore Ortisei on foot",
+      "Take in the Seceda ridgeline",
+      "Walk beside Lago di Braies",
+      "Stop for lunch in an alpine hut",
+      "Explore Alpe di Siusi",
+      "Try handmade casunziei"
+    ]
+  },
+  {
+    "destinationId": "wadi-rum",
+    "activities": [
+      "Watch sunset over the red dunes",
+      "Visit a rock bridge with a guide",
+      "Share breakfast at a Bedouin camp"
+    ]
+  },
+  {
+    "destinationId": "bali",
+    "activities": [
+      "Explore Ubud’s craft stalls",
+      "Walk the rice terraces",
+      "Visit Lake Bratan",
+      "Try a Balinese cooking class",
+      "Rest by the sea in Sanur",
+      "See the Uluwatu cliffs",
+      "Choose a favorite warung for lunch"
+    ]
+  },
+  {
+    "destinationId": "cappadocia",
+    "activities": ["Watch sunrise in Göreme", "Walk through Rose Valley", "Try pottery in Avanos"]
+  },
+  {
+    "destinationId": "lofoten",
+    "activities": [
+      "Settle into a cabin in Reine",
+      "Visit the village of Å",
+      "Walk along Ramberg beach",
+      "Paddle with a local guide",
+      "Browse galleries in Henningsvær",
+      "Stop for a fish supper"
+    ]
+  },
+  {
+    "destinationId": "marrakech",
+    "activities": [
+      "Walk around the Koutoubia gardens",
+      "Explore the artisan souks",
+      "Visit Bahia Palace",
+      "Make mint tea at a riad"
+    ]
+  },
+  {
+    "destinationId": "amalfi",
+    "activities": [
+      "Arrive in Amalfi town",
+      "Ferry to Positano",
+      "Visit a lemon grove",
+      "Walk through Ravello’s gardens",
+      "Enjoy a beach morning in Maiori"
+    ]
+  }
+]

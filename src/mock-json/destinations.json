@@ -1,0 +1,218 @@
+[
+  {
+    "id": "santorini",
+    "name": "Santorini",
+    "country": "Greece",
+    "style": "Coastal",
+    "days": 4,
+    "dailyRate": 185,
+    "season": "May–June or September",
+    "story": "Follow the caldera rim from whitewashed lanes to a quiet dinner by the water.",
+    "images": [
+      {
+        "src": "santorini0.webp",
+        "alt": "Oia church above the Aegean"
+      },
+      {
+        "src": "santorini1.webp",
+        "alt": "Whitewashed terrace at sunset"
+      },
+      {
+        "src": "santorini2.webp",
+        "alt": "Sailboat near volcanic cliffs"
+      }
+    ]
+  },
+  {
+    "id": "kyoto",
+    "name": "Kyoto",
+    "country": "Japan",
+    "style": "Culture",
+    "days": 5,
+    "dailyRate": 145,
+    "season": "March–April or November",
+    "story": "Start early among the shrine gates, then take your time over tea in Higashiyama.",
+    "images": [
+      {
+        "src": "kyoto0.webp",
+        "alt": "Pagoda beneath cherry blossoms"
+      },
+      {
+        "src": "kyoto1.webp",
+        "alt": "Vermilion shrine gates"
+      },
+      {
+        "src": "kyoto2.webp",
+        "alt": "Sunlit bamboo grove"
+      }
+    ]
+  },
+  {
+    "id": "dolomites",
+    "name": "Dolomites",
+    "country": "Italy",
+    "style": "Nature",
+    "days": 6,
+    "dailyRate": 165,
+    "season": "June–September",
+    "story": "Base yourself in the valleys and make a slow circuit of mountain huts and glacial lakes.",
+    "images": [
+      {
+        "src": "dolomites0.webp",
+        "alt": "Sunlit ridges above green meadows"
+      },
+      {
+        "src": "dolomites1.webp",
+        "alt": "Boats on a mountain lake"
+      },
+      {
+        "src": "dolomites2.webp",
+        "alt": "Alpine meadow and cabin"
+      }
+    ]
+  },
+  {
+    "id": "wadi-rum",
+    "name": "Wadi Rum",
+    "country": "Jordan",
+    "style": "Adventure",
+    "days": 3,
+    "dailyRate": 95,
+    "season": "March–May or October",
+    "story": "Ride between sandstone walls with a local guide and settle in for tea as the rocks turn red.",
+    "images": [
+      {
+        "src": "wadi-rum0.webp",
+        "alt": "Camels below sandstone cliffs"
+      },
+      {
+        "src": "wadi-rum1.webp",
+        "alt": "Desert camp at night"
+      },
+      {
+        "src": "wadi-rum2.webp",
+        "alt": "Natural rock bridge"
+      }
+    ]
+  },
+  {
+    "id": "bali",
+    "name": "Bali",
+    "country": "Indonesia",
+    "style": "Nature",
+    "days": 7,
+    "dailyRate": 90,
+    "season": "May–September",
+    "story": "Leave time between the rice terraces and the coast for a long lunch in a village warung.",
+    "images": [
+      {
+        "src": "bali0.webp",
+        "alt": "Temple on Lake Bratan"
+      },
+      {
+        "src": "bali1.webp",
+        "alt": "Rice terraces"
+      },
+      {
+        "src": "bali2.webp",
+        "alt": "Bali coastline"
+      }
+    ]
+  },
+  {
+    "id": "cappadocia",
+    "name": "Cappadocia",
+    "country": "Türkiye",
+    "style": "Adventure",
+    "days": 3,
+    "dailyRate": 125,
+    "season": "April–June or September",
+    "story": "Watch balloons from a rooftop at dawn and follow the changing shadows through Rose Valley.",
+    "images": [
+      {
+        "src": "cappadocia0.webp",
+        "alt": "Balloons above Göreme"
+      },
+      {
+        "src": "cappadocia1.webp",
+        "alt": "Breakfast on a terrace"
+      },
+      {
+        "src": "cappadocia2.webp",
+        "alt": "Rose Valley rock formations"
+      }
+    ]
+  },
+  {
+    "id": "lofoten",
+    "name": "Lofoten",
+    "country": "Norway",
+    "style": "Nature",
+    "days": 6,
+    "dailyRate": 210,
+    "season": "June–August for hiking",
+    "story": "Sleep in a red fishing cabin near Reine and explore the islands one inlet at a time.",
+    "images": [
+      {
+        "src": "lofoten0.webp",
+        "alt": "Northern lights over fishing cabins in winter"
+      },
+      {
+        "src": "lofoten1.webp",
+        "alt": "White sand beach in summer"
+      },
+      {
+        "src": "lofoten2.webp",
+        "alt": "Kayak in a fjord"
+      }
+    ]
+  },
+  {
+    "id": "marrakech",
+    "name": "Marrakech",
+    "country": "Morocco",
+    "style": "Culture",
+    "days": 4,
+    "dailyRate": 110,
+    "season": "March–May or October",
+    "story": "Take a turn through the lantern stalls and follow the scent of mint tea back to your riad.",
+    "images": [
+      {
+        "src": "marrakech0.webp",
+        "alt": "Tiled courtyard in a riad"
+      },
+      {
+        "src": "marrakech1.webp",
+        "alt": "Lanterns in the souk"
+      },
+      {
+        "src": "marrakech2.webp",
+        "alt": "Silver teapot and mint tea"
+      }
+    ]
+  },
+  {
+    "id": "amalfi",
+    "name": "Amalfi Coast",
+    "country": "Italy",
+    "style": "Coastal",
+    "days": 5,
+    "dailyRate": 195,
+    "season": "May–June or September",
+    "story": "Pair a morning ferry ride with lemon groves, hillside gardens and a late swim in Positano.",
+    "images": [
+      {
+        "src": "amalfi0.webp",
+        "alt": "Positano at dusk"
+      },
+      {
+        "src": "amalfi1.webp",
+        "alt": "Lemons above the coast"
+      },
+      {
+        "src": "amalfi2.webp",
+        "alt": "Beach in Positano"
+      }
+    ]
+  }
+]

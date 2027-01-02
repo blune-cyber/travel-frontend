@@ -1,0 +1,93 @@
+[
+  {
+    "id": "santorini",
+    "destinationId": "santorini",
+    "title": "Aegean evenings",
+    "price": 740,
+    "inclusions": [
+      "3 nights in a guesthouse",
+      "Daily breakfast and local transfers",
+      "Caldera cruise"
+    ]
+  },
+  {
+    "id": "kyoto",
+    "destinationId": "kyoto",
+    "title": "Kyoto in bloom",
+    "price": 725,
+    "inclusions": ["4 nights in a ryokan", "Daily breakfast and local transfers", "Tea ceremony"]
+  },
+  {
+    "id": "dolomites",
+    "destinationId": "dolomites",
+    "title": "Along the alpine ridges",
+    "price": 990,
+    "inclusions": [
+      "5 nights in a mountain lodge",
+      "Daily breakfast and local transfers",
+      "Guided alpine walk"
+    ]
+  },
+  {
+    "id": "wadi-rum",
+    "destinationId": "wadi-rum",
+    "title": "Under the desert stars",
+    "price": 285,
+    "inclusions": [
+      "2 nights in a desert camp",
+      "Daily breakfast and local transfers",
+      "Guided desert drive"
+    ]
+  },
+  {
+    "id": "bali",
+    "destinationId": "bali",
+    "title": "Bali at an easy pace",
+    "price": 630,
+    "inclusions": ["6 nights in a villa", "Daily breakfast and local transfers", "Cooking class"]
+  },
+  {
+    "id": "cappadocia",
+    "destinationId": "cappadocia",
+    "title": "Above the valleys",
+    "price": 375,
+    "inclusions": [
+      "2 nights in a cave hotel",
+      "Daily breakfast and local transfers",
+      "Guided valley walk"
+    ]
+  },
+  {
+    "id": "lofoten",
+    "destinationId": "lofoten",
+    "title": "Life on the fjords",
+    "price": 1260,
+    "inclusions": [
+      "5 nights in a fishing cabin",
+      "Daily breakfast and local transfers",
+      "Guided kayak trip"
+    ]
+  },
+  {
+    "id": "marrakech",
+    "destinationId": "marrakech",
+    "title": "Inside the medina",
+    "price": 440,
+    "inclusions": [
+      "3 nights in a riad",
+      "Daily breakfast and local transfers",
+      "Medina walking tour"
+    ]
+  },
+  {
+    "id": "amalfi",
+    "destinationId": "amalfi",
+    "title": "The lemon coast",
+    "price": 975,
+    "inclusions": [
+      "4 nights in a guesthouse",
+      "Daily breakfast and local transfers",
+      "Lemon grove visit"
+    ]
+  }
+]
