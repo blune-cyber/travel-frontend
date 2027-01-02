@@ -4,7 +4,13 @@
 
 A design-first React portfolio project that brings destination discovery, trip planning, and a simulated booking experience into one thoughtful, visually cohesive interface.
 
-**Status:** Design & planning · First release in progress
+**Status:** High-fidelity design baseline published · React implementation planned
+
+![Waylune homepage concept](design-reference/01-home-hero.jpg)
+
+**[Explore the complete UI design gallery →](design-reference/README.md)**
+
+28 desktop screenshots document the interactive prototype, from individual components to the full discovery, planning and simulated booking flows. This is the reference for pixel-accurate React implementation and visual QA.
 
 ## The idea
 
@@ -25,7 +31,7 @@ Planning a trip often means switching between destination guides, package listin
 
 ## Design to code
 
-The project starts with a low-fidelity UI/UX map, followed by high-fidelity Figma designs. The implementation will translate the designs into reusable React components, preserving layout, typography, spacing, and interaction details across desktop and mobile.
+The project starts with a low-fidelity UI/UX map, followed by an AI-assisted high-fidelity interactive HTML prototype. The implementation will translate the designs into reusable React components, preserving layout, typography, spacing, and interaction details across desktop and mobile.
 
 - A shared design language: typography, color, spacing, states, and consistent components.
 - Responsive layouts with deliberate breakpoints, rather than simply shrinking desktop screens.
@@ -37,12 +43,12 @@ The project starts with a low-fidelity UI/UX map, followed by high-fidelity Figm
 
 React and JavaScript form the core. Use feature-focused organization, shared components only where they earn their place, and local/mock data for a complete frontend experience. No backend, real payments, or production booking service are required for this portfolio release.
 
-Each feature is implemented and verified before moving to the next. Keep commits focused and descriptive. Test the main user flows, form validation, responsive behavior, loading/empty/error states, and visual fidelity against the Figma reference.
+Each feature is implemented and verified before moving to the next. Keep commits focused and descriptive. Test the main user flows, form validation, responsive behavior, loading/empty/error states, and visual fidelity against the [design reference](design-reference/README.md).
 
 ## One-week delivery plan
 
 - [ ] Day 1: Product scope, page map, low-fidelity wireframes, and component inventory
-- [ ] Day 2: Figma visual direction, reusable components, and responsive foundations
+- [ ] Day 2: High-fidelity visual direction, reusable components, and responsive foundations
 - [ ] Day 3: Home and Destination Explorer
 - [ ] Day 4: Destination Details and Travel Packages
 - [ ] Day 5: Interactive Trip Planner
@@ -51,7 +57,7 @@ Each feature is implemented and verified before moving to the next. Keep commits
 
 ## Project walkthrough
 
-The Figma design, screenshots, live demo, and setup instructions will be added as those milestones are completed. All bookings and prices in the first release are demonstrative, not real transactions.
+The [UI design gallery](design-reference/README.md) is available now. Implementation previews, mobile references, live demo, and setup instructions will be added as those milestones are completed. All bookings and prices in the first release are demonstrative, not real transactions.
 
 ---
 
