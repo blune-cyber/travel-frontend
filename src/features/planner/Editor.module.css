@@ -1,0 +1,30 @@
+.dayEdit {
+  display: grid;
+  gap: var(--space-12);
+  grid-template-columns: minmax(0, 1fr) 120px;
+  border-top: var(--rule);
+  padding: 18px 0;
+}
+.dayEdit strong {
+  grid-column: 1/-1;
+  color: var(--gold);
+}
+.cost {
+  position: sticky;
+  top: 25px;
+}
+.cost .price {
+  padding: 13px 0;
+  border-bottom: var(--rule);
+}
+@media (max-width: 850px) {
+  .cost {
+    position: static;
+    grid-row: 1;
+  }
+}
+@media (max-width: 660px) {
+  .dayEdit {
+    grid-template-columns: 1fr;
+  }
+}

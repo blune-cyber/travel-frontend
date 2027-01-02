@@ -22,9 +22,8 @@ export function Select({ label, value, options, onChange, icon }: Props) {
   const root = useDismiss(open, () => setOpen(false));
   const selected = options.find((o) => o.value === value) ?? options[0];
   function focus(index: number) {
-    root.current
-      ?.querySelectorAll<HTMLButtonElement>('[role=option]')
-      [(index + options.length) % options.length]?.focus({ preventScroll: true });
+    const choices = root.current?.querySelectorAll<HTMLButtonElement>('[role=option]');
+    choices?.[(index + options.length) % options.length]?.focus({ preventScroll: true });
   }
   function show() {
     setOpen(true);

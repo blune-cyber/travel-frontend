@@ -1,3 +1,5 @@
+import { Planner } from '@/features/planner/Planner';
+import { Trips } from '@/features/collections/Trips';
 import { Catalog } from '@/components/Catalog';
 import { Explorer } from '@/features/destinations/Explorer';
 import { Details } from '@/features/destinations/Details';
@@ -42,6 +44,18 @@ export function App() {
         <Route
           path="favorites"
           element={<Catalog>{(catalog) => <Favorites catalog={catalog} />}</Catalog>}
+        />
+        <Route
+          path="planner"
+          element={<Catalog>{(catalog) => <Planner catalog={catalog} />}</Catalog>}
+        />
+        <Route
+          path="trips/:id"
+          element={<Catalog>{(catalog) => <Planner catalog={catalog} />}</Catalog>}
+        />
+        <Route
+          path="trips"
+          element={<Catalog>{(catalog) => <Trips catalog={catalog} />}</Catalog>}
         />
       </Route>
     </Routes>

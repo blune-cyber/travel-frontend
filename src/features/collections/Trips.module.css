@@ -1,0 +1,23 @@
+.triprow {
+  display: grid;
+  grid-template-columns: 28% 1fr;
+  gap: 30px;
+  margin-top: 20px;
+}
+.triprow .picture {
+  min-height: 160px;
+}
+.triprow h3 {
+  margin-bottom: var(--space-12);
+}
+@media (max-width: 660px) {
+  .triprow {
+    gap: var(--space-16);
+  }
+  .triprow .picture {
+    min-height: 190px;
+  }
+  .triprow {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,90 @@
+.picks {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-16);
+}
+
+.steps {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: var(--space-24) 0 35px;
+  color: var(--muted);
+}
+.steps li {
+  border-bottom: 2px solid var(--line);
+  padding: 10px 0;
+}
+.steps [aria-current] {
+  color: var(--gold);
+  border-color: currentColor;
+}
+.plannerImage {
+  min-height: 380px;
+  display: flex;
+  align-items: end;
+  padding: 25px;
+}
+.picks .picture {
+  border: 2px solid transparent;
+  aspect-ratio: 1.22;
+  display: flex;
+  align-items: end;
+  padding: 13px;
+  text-align: left;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 14px;
+  text-shadow: 0 1px 4px #061429;
+}
+.picks .picture[aria-pressed='true'],
+.picks .picture:hover {
+  border-color: var(--gold);
+}
+.picks .picture[aria-pressed='true'] span {
+  color: #ffdaa7;
+}
+@media (max-width: 1100px) {
+  .picks {
+    grid-template-columns: 1fr 1fr;
+  }
+  .picks .picture {
+    aspect-ratio: 1.7;
+  }
+}
+@media (max-width: 850px) {
+  .picks {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .picks .picture {
+    aspect-ratio: 1.2;
+  }
+  .plannerImage {
+    min-height: 230px;
+  }
+}
+@media (max-width: 660px) {
+  .picks {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .picks .picture {
+    font-size: 0.92rem;
+    aspect-ratio: 1.22;
+    padding: 9px;
+  }
+  .steps {
+    font-size: 0.82rem;
+    grid-template-columns: repeat(4, auto);
+  }
+  .steps li {
+    text-align: center;
+  }
+  .plannerImage {
+    display: none;
+  }
+}
+.steps + div form:focus {
+  outline: none;
+}
