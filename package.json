@@ -15,7 +15,8 @@
     "format": "prettier --write .",
     "test": "vitest run",
     "test:e2e": "playwright test",
-    "visual": "playwright test -c visual.config.ts"
+    "visual": "playwright test -c visual.config.ts",
+    "test:integration": "playwright test -c integration.config.ts"
   },
   "dependencies": {
     "react": "^19.2.0",
