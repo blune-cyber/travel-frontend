@@ -1,0 +1,176 @@
+.waylune-navbar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  z-index: 30;
+  display: block;
+}
+.desktop-nav {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.desktop-nav {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.mobile-nav {
+  display: none;
+}
+.mobile-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+@media (max-width: 900px) {
+  .desktop-nav {
+    display: none;
+  }
+  .mobile-nav {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-12);
+    margin: 14px var(--space-24);
+    padding: var(--space-8) var(--space-12) var(--space-12);
+    background: linear-gradient(115deg, #17243cf7, #10192eeb);
+    border-radius: var(--space-16);
+    border-bottom: 1px solid #edbd7a99;
+  }
+  .mobile-logo {
+    width: 160px;
+    height: auto;
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+  .mobile-actions :is(a, button) {
+    height: 40px;
+    display: grid;
+    place-items: center;
+    padding: 0 11px;
+    border: 0;
+    border-radius: 11px;
+    white-space: nowrap;
+    transition: background 0.4s;
+  }
+  .mobile-fav,
+  .mobile-menu-toggle {
+    background: transparent;
+    color: var(--gold);
+  }
+  .mobile-actions svg {
+    width: 20px;
+    height: 20px;
+    stroke: var(--gold);
+    fill: none;
+    stroke-width: 1.75;
+  }
+  .mobile-actions .mobile-plan {
+    background: var(--amber);
+    color: var(--midnight);
+    font-weight: 700;
+    font-size: 13px;
+  }
+  .mobile-actions .mobile-plan:hover {
+    background: #f5d39e;
+  }
+  .mobile-fav:hover,
+  .mobile-menu-toggle:hover {
+    background: #edbd7a20;
+  }
+  .mobile-links {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 7px);
+    width: 220px;
+    padding: 9px;
+    border: 1px solid #edbd7a44;
+    background: var(--blue);
+    border-radius: 14px;
+    box-shadow: 0 10px 30px #0004;
+  }
+  .mobile-links a {
+    display: flex;
+    width: 100%;
+    padding: var(--space-12);
+    border: 0;
+    justify-content: flex-start;
+    color: var(--ivory);
+  }
+  .mobile-links a:hover,
+  .mobile-links .selected {
+    background: #edbd7a20;
+    color: var(--gold);
+  }
+}
+@media (max-width: 660px) {
+  .mobile-nav {
+    margin: var(--space-12) 13px;
+    padding: 7px 9px 10px;
+    gap: 5px;
+  }
+  .mobile-logo {
+    width: 132px;
+  }
+  .mobile-actions {
+    gap: 3px;
+  }
+  .mobile-actions :is(a, button) {
+    padding: 0 var(--space-8);
+  }
+  .mobile-actions .mobile-plan {
+    font-size: var(--space-12);
+  }
+  .mobile-actions .mobile-fav {
+    display: none;
+  }
+}
+
+.desktop-nav {
+  background: url('../../assets/nav-frame.svg') center/contain no-repeat;
+  stroke: none;
+  fill: var(--ivory);
+}
+.hover {
+  transform-box: fill-box;
+  transform-origin: left;
+  transform: scaleX(0);
+  opacity: 0;
+  transition:
+    transform var(--fill),
+    opacity 0.42s ease;
+}
+.link {
+  cursor: pointer;
+  outline: 0;
+  fill: var(--ivory);
+}
+.link[data-active='true'] {
+  fill: var(--gold);
+}
+.link:last-of-type {
+  fill: var(--midnight);
+}
+.link:hover .hover,
+.link:focus-visible .hover {
+  transform: scaleX(1);
+  opacity: 1;
+}
+.link:focus-visible .target {
+  stroke: var(--gold);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 3;
+}
+.plane {
+  filter: drop-shadow(0 0 3px #edbd7a55);
+}
+.mobile-actions {
+  font: 600 14px/1.2 system-ui;
+}
+.mobile-links a {
+  border-radius: var(--radius-lg);
+}

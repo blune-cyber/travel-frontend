@@ -1,0 +1,237 @@
+.hero-scenes {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: -2;
+  pointer-events: none;
+  background: var(--midnight);
+}
+.scene {
+  position: absolute;
+  inset: -2%;
+  background-size: cover;
+  background-position: 50% 42%;
+  opacity: 0;
+  transform: scale(1.035);
+  transition: opacity 1.35s cubic-bezier(0.3, 0.05, 0.3, 1);
+  will-change: opacity, transform;
+}
+.scene.is-current {
+  opacity: 1;
+}
+.scene.is-current {
+  animation: cinematic-drift 10.5s cubic-bezier(0.2, 0.45, 0.35, 1) both;
+}
+@keyframes cinematic-drift {
+  from {
+    transform: scale(1.035) translate3d(0, 0, 0);
+  }
+  to {
+    transform: scale(1.115) translate3d(-0.85%, 0.55%, 0);
+  }
+}
+.carousel-bottom {
+  position: absolute;
+  bottom: 44px;
+  left: var(--gutter);
+  right: var(--gutter);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  z-index: 7;
+  color: var(--ivory);
+  font-family: var(--body);
+}
+.carousel-bottom {
+  animation: controls-in 0.85s cubic-bezier(0.25, 0.75, 0.25, 1) 3.55s both;
+}
+@keyframes controls-in {
+  from {
+    opacity: 0;
+    filter: blur(5px);
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: none;
+  }
+}
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+.circle-control {
+  height: 40px;
+  width: 40px;
+  flex: none;
+  padding: 0;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid #f5efe562;
+  border-radius: 50%;
+  background: #10192e22;
+  color: var(--ivory);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition:
+    border-color 0.3s ease,
+    color 0.3s ease;
+}
+.circle-control:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(110deg, #edbd7a18, #edbd7a3a);
+  transform: scaleX(0);
+  transform-origin: left;
+  opacity: 0;
+  transition:
+    transform var(--fill),
+    opacity 0.42s ease;
+  z-index: -1;
+}
+.circle-control:hover:before,
+.circle-control:focus-visible:before {
+  transform: scaleX(1);
+  opacity: 1;
+}
+.circle-control:hover,
+.circle-control:focus-visible {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+.circle-control:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+.circle-control svg {
+  width: 19px;
+  height: 19px;
+  stroke-width: 1.7;
+}
+.carousel-index {
+  font-size: 14px;
+  font-weight: 700;
+  min-width: 20px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.carousel-total {
+  color: var(--silver);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.carousel-track {
+  position: relative;
+  width: 110px;
+  height: 2px;
+  background: #f5efe549;
+  overflow: hidden;
+  border-radius: 5px;
+}
+.carousel-progress {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #d9a45c, #f1cb8f);
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+.pause-control {
+  width: 32px;
+  height: 32px;
+  border-color: #f5efe52e;
+  margin-left: 4px;
+}
+.pause-control svg {
+  width: 15px;
+  height: 15px;
+}
+.location-label {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 9px;
+  white-space: nowrap;
+  font-size: 15px;
+  font-weight: 400;
+  text-shadow: 0 1px var(--space-8) #071429;
+}
+.location-label svg {
+  width: 17px;
+  height: 17px;
+  color: var(--gold);
+  stroke-width: 1.7;
+  flex: none;
+}
+.location-label,
+.carousel-index {
+  animation: label-in 0.68s cubic-bezier(0.25, 0.75, 0.25, 1) both;
+}
+@keyframes label-in {
+  from {
+    opacity: 0.2;
+    transform: translateY(8px);
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: blur(0);
+  }
+}
+@media (max-width: 660px) {
+  .carousel-bottom {
+    bottom: 38px;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .carousel-track {
+    width: 70px;
+  }
+  .carousel-controls {
+    gap: var(--space-8);
+  }
+  .location-label {
+    font-size: 13px;
+  }
+  .pause-control {
+    margin-left: 1px;
+  }
+}
+
+.carousel-progress {
+  animation: advance 8s linear forwards;
+}
+.hold .carousel-progress {
+  animation-play-state: paused;
+}
+@keyframes advance {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.scene:nth-child(1) {
+  background-image: url('../../assets/images/amalfi0.webp');
+}
+.scene:nth-child(2) {
+  background-image: url('../../assets/images/kyoto0.webp');
+}
+.scene:nth-child(3) {
+  background-image: url('../../assets/images/wadi-rum0.webp');
+}
+@media (prefers-reduced-motion: reduce) {
+  :global(#root) .carousel-track .carousel-progress {
+    animation: advance 8s linear forwards;
+    opacity: 0;
+  }
+  :global(#root) .hold .carousel-progress {
+    animation-play-state: paused;
+  }
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 180"><style>@keyframes breathe{0%,100%{opacity:.48}50%{opacity:1}}#bottomPulse{animation:breathe 5.8s ease-in-out infinite}@media(prefers-reduced-motion:reduce){#bottomPulse{animation:none;opacity:.75}}</style><defs>
+ 
+ <linearGradient id="shell" x1="0" y1="0" x2=".95" y2="1"><stop stop-color="#1B2B42"/><stop offset=".7" stop-color="#131F35"/><stop offset="1" stop-color="#17243C"/></linearGradient>
+ 
+ 
+ <filter id="shadow" x="-10%" y="-50%" width="120%" height="250%"><feGaussianBlur stdDeviation="12"/></filter>
+<linearGradient id="navBottomLight" gradientUnits="userSpaceOnUse" x1="110" y1="129.5" x2="1330" y2="129.5"><stop stop-color="#EDBD7A" stop-opacity="0"/><stop offset=".12" stop-color="#D9A45C" stop-opacity=".48"/><stop offset=".5" stop-color="#F3C88A" stop-opacity="1"/><stop offset=".88" stop-color="#D9A45C" stop-opacity=".48"/><stop offset="1" stop-color="#EDBD7A" stop-opacity="0"/></linearGradient><filter id="navBottomBlur" filterUnits="userSpaceOnUse" x="95" y="112" width="1250" height="36"><feGaussianBlur stdDeviation="4"/></filter></defs>
+
+
+<rect x="90" y="40" width="1260" height="90" rx="22" fill="url(#shell)"/><g id="bottomPulse" fill="none" stroke="url(#navBottomLight)" stroke-linecap="round"><path d="M110 129.5 H1330" stroke-width="4.2" opacity=".58" filter="url(#navBottomBlur)"/><path d="M110 129.5 H1330" stroke-width="1.5" opacity=".86"/></g>
+</svg>
