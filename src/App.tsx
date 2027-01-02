@@ -1,8 +1,9 @@
+import { Booking } from '@/features/booking/Booking';
 import { Planner } from '@/features/planner/Planner';
 import { Trips } from '@/features/collections/Trips';
 import { Catalog } from '@/components/Catalog';
 import { Explorer } from '@/features/destinations/Explorer';
-import { Details } from '@/features/destinations/Details';
+import { Details, Missing } from '@/features/destinations/Details';
 import { Packages } from '@/features/packages/Packages';
 import { Favorites } from '@/features/collections/Favorites';
 import { useEffect } from 'react';
@@ -57,6 +58,11 @@ export function App() {
           path="trips"
           element={<Catalog>{(catalog) => <Trips catalog={catalog} />}</Catalog>}
         />
+        <Route
+          path="booking/:id"
+          element={<Catalog>{(catalog) => <Booking catalog={catalog} />}</Catalog>}
+        />
+        <Route path="*" element={<Missing />} />
       </Route>
     </Routes>
   );
