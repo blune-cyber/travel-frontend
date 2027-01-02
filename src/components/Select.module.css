@@ -243,3 +243,88 @@
 .hero {
   position: relative;
 }
+.filter {
+  position: relative;
+}
+.filterValue {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.filterValue:after {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border: solid var(--gold);
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+  margin: -3px 4px 0;
+}
+.trigger[aria-expanded='true'] .filterValue:after {
+  transform: rotate(225deg);
+  margin-top: 3px;
+}
+.options {
+  position: absolute;
+  top: calc(100% + 9px);
+  z-index: 5;
+  background: #17243c;
+  border: 1px solid #edbd7a55;
+  border-radius: 13px;
+  box-shadow: 0 15px 32px #060d20aa;
+  padding: 6px;
+  width: 100%;
+  animation: var(--reveal) 0.32s ease-out;
+}
+.options .filterOption {
+  display: flex;
+  justify-content: start;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  padding-inline: 12px;
+  color: var(--ivory);
+  font-weight: 400;
+}
+.options .filterOption[aria-selected='true'] {
+  color: #10192e;
+  font-weight: 700;
+}
+@media (max-width: 660px) {
+  .filterValue {
+    font-size: 0.92rem;
+    padding-inline: 11px;
+  }
+  .options .filterOption {
+    font-size: 0.9rem;
+  }
+}
+
+.trigger {
+  width: 100%;
+  text-align: left;
+}
+.filterLabel {
+  composes: fieldLabel from './Field.module.css';
+}
+.filterValue {
+  composes: input from './Field.module.css';
+}
+.options {
+  visibility: hidden;
+}
+.options.open {
+  visibility: visible;
+}
+.options .filterOption {
+  padding: 11px 12px;
+  min-height: 46px;
+  line-height: 1.35;
+  font-size: 0.94rem;
+}
+.filterOption:hover {
+  background: #edbd7a19;
+}
+.filterOption[aria-selected='true'] {
+  background: var(--amber);
+}

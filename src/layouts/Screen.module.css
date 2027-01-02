@@ -1,0 +1,74 @@
+.screen {
+  padding: 0 var(--gutter) 80px;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at 20% 0%, #1a2a47, transparent 620px);
+}
+.toolrow {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  min-height: 94px;
+  margin-bottom: 44px;
+  border-bottom: var(--rule);
+}
+.toolrow :first-child {
+  justify-self: start;
+}
+.toolrow :last-child {
+  justify-self: end;
+}
+.toolrow .name {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.name {
+  font-family: var(--serif);
+  letter-spacing: -0.026em;
+  line-height: 1.2;
+}
+.reviewList {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-16);
+}
+.reviewList a {
+  min-height: 80px;
+  background: var(--blue);
+}
+
+@media (max-width: 850px) {
+  .reviewList {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 660px) {
+  .toolrow {
+    min-height: 76px;
+    margin-bottom: 30px;
+  }
+  .toolrow .name {
+    font-size: 1.35rem;
+  }
+  .toolrow :is(button, a) {
+    font-size: 0.81rem;
+  }
+  .toolrow {
+    grid-template-columns: auto 1fr auto;
+    gap: var(--space-12);
+    justify-items: center;
+  }
+  .reviewList {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .reviewList a {
+    padding: var(--space-12) 6px;
+    font-size: 0.89rem;
+  }
+}
+@media (max-width: 370px) {
+  .screen {
+    padding-inline: var(--space-16);
+  }
+}

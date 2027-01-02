@@ -1,0 +1,25 @@
+.trip h3 {
+  font-size: 1.65rem;
+  margin: 10px 0;
+}
+.tripPhoto {
+  height: clamp(185px, 17vw, 255px);
+  border-radius: 17px;
+}
+.trip .meta {
+  margin: var(--space-16) 0 6px;
+  color: var(--muted);
+}
+.trip .price {
+  margin-top: 15px;
+  gap: var(--space-8);
+}
+.trip a:focus-visible {
+  display: block;
+  border-radius: 17px;
+}
+@media (max-width: 660px) {
+  .tripPhoto {
+    height: 210px;
+  }
+}

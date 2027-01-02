@@ -1,0 +1,84 @@
+.btn,
+.heart {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 19px;
+  min-height: 46px;
+  border: 1px solid #edbd7a69;
+  color: var(--gold);
+  font-size: 0.94rem;
+  font-weight: 700;
+  border-radius: var(--radius);
+  background: transparent;
+  transition:
+    color 0.4s,
+    border-color 0.4s;
+  overflow: hidden;
+  position: relative;
+  isolation: isolate;
+  line-height: 1.35;
+  text-align: center;
+}
+:is(.btn, .heart):before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(103deg, #edbd7a15, #edbd7a36);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.55s cubic-bezier(0.22, 0.68, 0.28, 1);
+}
+:is(.btn, .heart):is(:hover, :focus-visible):before {
+  transform: scaleX(1);
+}
+:is(.btn, .heart):hover {
+  border-color: var(--gold);
+}
+.primary,
+.btn[aria-pressed='true'] {
+  color: var(--midnight);
+  background: var(--amber);
+  border-color: transparent;
+}
+.primary:before,
+.btn[aria-pressed='true']:before {
+  background: linear-gradient(105deg, #f6d9ab, var(--gold));
+}
+.heart {
+  color: #fff9ef;
+  background: #0a162ca1;
+  border: 1px solid #fff5e559;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  padding: 0;
+  backdrop-filter: blur(12px);
+  flex: none;
+}
+.heart[aria-pressed='true'] {
+  border-color: #edbd7ab0;
+  color: var(--gold);
+  background: #10192ee8;
+}
+.heart[aria-pressed='true'] svg {
+  fill: currentColor;
+}
+.heart:hover {
+  color: var(--gold);
+}
+.text {
+  color: var(--gold);
+  padding: 6px 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  font-weight: 700;
+}
+
+.text:hover {
+  text-decoration: underline;
+}

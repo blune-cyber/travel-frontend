@@ -1,0 +1,19 @@
+.empty {
+  margin-top: 40px;
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+  text-align: center;
+  padding-block: 70px;
+}
+.empty > svg {
+  width: 48px;
+  height: 48px;
+  color: var(--gold);
+}
+.error {
+  color: #ffb6a6;
+}
+.error:empty {
+  display: none;
+}

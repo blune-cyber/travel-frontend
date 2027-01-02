@@ -1,0 +1,6 @@
+.issue {
+  font-size: 0.875rem;
+  background: var(--midnight);
+  padding: var(--space-8);
+  border-radius: var(--radius);
+}

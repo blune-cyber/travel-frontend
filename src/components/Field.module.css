@@ -1,0 +1,36 @@
+.fieldLabel {
+  display: grid;
+  gap: 7px;
+  color: var(--ivory);
+  font-weight: 700;
+  font-size: 0.925rem;
+  min-width: 0;
+}
+.input,
+.radio {
+  background: #16243e;
+  color: var(--ivory);
+  font-weight: 400;
+  font-size: 1rem;
+  border-radius: var(--space-12);
+  border: 1px solid #c1cadd48;
+  padding: 13px 15px;
+  width: 100%;
+  min-height: 53px;
+  min-width: 0;
+  color-scheme: dark;
+  line-height: 1.45;
+}
+.input::placeholder {
+  color: #b5bfd1;
+}
+.radio input {
+  accent-color: var(--gold);
+}
+.radio {
+  width: auto;
+  cursor: pointer;
+}
+.radio:has(input:checked) {
+  border-color: var(--gold);
+}

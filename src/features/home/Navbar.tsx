@@ -146,7 +146,7 @@ export function Navbar() {
             <stop offset="1" stopColor="#edbd7a" />
           </linearGradient>
         </defs>
-        <path d="M1119 60v50" stroke="#f5efe526" />
+        <path d="M1123 63v44" stroke="#f5efe530" />
         <image href={logo} x="115" y="51" width="220" height="64" />
         <g transform="translate(984 75)" fill="none" stroke="var(--ivory)" strokeWidth="1.8">
           <path d="M20.5 5.7a5.4 5.4 0 0 0-8.5.9 5.4 5.4 0 0 0-8.5-.9C-1 11 6 16 12 21c6-5 13-10 8.5-15.3Z" />

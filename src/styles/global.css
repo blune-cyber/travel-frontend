@@ -1,5 +1,7 @@
 @import './fonts.css';
 :root {
+  --pulse: breathe;
+  --reveal: focus-in;
   --midnight: #10192e;
   --blue: #17243c;
   --gold: #edbd7a;
@@ -130,4 +132,7 @@ small {
     animation: none;
     transition: none;
   }
+}
+main:focus {
+  outline: none;
 }
