@@ -18,14 +18,14 @@ Planning a trip often means switching between destination guides, package listin
 
 ## Product scope
 
-| Feature | Planned experience |
-| --- | --- |
-| Home | Immersive introduction, curated destinations, featured packages, and clear entry points into exploration. |
-| Destination Explorer | Search, filter, and compare destinations through responsive cards and useful empty states. |
-| Destination Details | Destination imagery, essential travel information, activities, and a clear path to planning. |
-| Travel Packages | Compare itinerary highlights, duration, inclusions, and illustrative pricing. |
-| Interactive Trip Planner | Build and edit a day-by-day itinerary, add activities, and see an estimated trip total. |
-| Booking Experience | A guided, validated booking flow with a review step and simulated confirmation. |
+| Feature                  | Planned experience                                                                                        |
+| ------------------------ | --------------------------------------------------------------------------------------------------------- |
+| Home                     | Immersive introduction, curated destinations, featured packages, and clear entry points into exploration. |
+| Destination Explorer     | Search, filter, and compare destinations through responsive cards and useful empty states.                |
+| Destination Details      | Destination imagery, essential travel information, activities, and a clear path to planning.              |
+| Travel Packages          | Compare itinerary highlights, duration, inclusions, and illustrative pricing.                             |
+| Interactive Trip Planner | Build and edit a day-by-day itinerary, add activities, and see an estimated trip total.                   |
+| Booking Experience       | A guided, validated booking flow with a review step and simulated confirmation.                           |
 
 **Core journeys:** Home → Explore → Destination details → Plan trip → Review booking. Alternatively, discover a package and continue directly to booking.
 
